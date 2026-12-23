@@ -1,0 +1,27 @@
+
+flowchart TD
+    A["CloudDesk Customer"] --> B["CloudDesk Support Website"]
+    B --> C["Connect AI Provider"]
+    C --> D["TensorPass AI Connect"]
+    D --> E["Customer AI Provider<br/>OpenAI / Claude / Gemini"]
+    E --> F["AI Support Assistant"]
+    F --> G["Knowledge Base Search Tool"]
+    G --> H["CloudDesk Knowledge Base"]
+    H --> G
+    G --> F
+    F --> I["Answer to Customer"]
+
+    subgraph CloudDesk["CloudDesk SaaS Platform"]
+        B
+        F
+        G
+        H
+    end
+
+    subgraph TensorPass["AI Connectivity Layer"]
+        D
+    end
+
+    subgraph Provider["External AI Provider"]
+        E
+    end

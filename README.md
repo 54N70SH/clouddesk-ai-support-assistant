@@ -70,7 +70,29 @@
 
 # \## Architecture
 
-# 
+#See the detailed documentation:
+
+- [System Architecture](docs/architecture.md)
+- [Architecture Diagram (Mermaid)](docs/architecture.mmd)
+
+### Architecture Overview
+
+The following diagram illustrates the customer journey,
+TensorPass AI Connect integration, AI provider connection,
+and CloudDesk knowledge-base workflow.
+
+```mermaid
+flowchart TD
+    A["CloudDesk Customer"] --> B["CloudDesk Support Website"]
+    B --> C["Connect AI Provider"]
+    C --> D["TensorPass AI Connect"]
+    D --> E["Customer AI Provider"]
+    E --> F["AI Support Assistant"]
+    F --> G["Knowledge Base Search"]
+    G --> H["CloudDesk Knowledge Base"]
+    H --> G
+    G --> F
+    F --> I["Answer to Customer"] 
 
 # 1\. Customer opens the CloudDesk support portal.
 
