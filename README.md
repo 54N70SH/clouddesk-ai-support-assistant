@@ -1,32 +1,266 @@
-# React + TypeScript + Vite
+# \# CloudDesk AI Support Assistant
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+# 
 
-Currently, two official plugins are available:
+# An AI-powered SaaS customer support demonstration built using React, TypeScript, Vite and TensorPass AI Connect.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+# 
 
-## React Compiler
+# CloudDesk demonstrates how a SaaS business can offer AI-assisted customer support while allowing visitors to connect their own supported AI provider accounts.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+# 
 
-## Expanding the Oxlint configuration
+# \## Business Use Case
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
+# 
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
-```
+# SaaS companies often incur recurring AI inference costs when providing AI-powered customer support.
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+# 
+
+# This project demonstrates an alternative integration model in which customers connect their own AI provider through TensorPass AI Connect, while CloudDesk manages its product knowledge and support experience.
+
+### Application Screenshot
+
+![CloudDesk AI Support Assistant](docs/screenshots/clouddesk-dashboard.png) 
+
+# Provider usage remains subject to the customer's AI provider's pricing, limits and terms.
+
+# 
+
+# \## Features
+
+# 
+
+# \- Customer support dashboard and chat interface.
+
+# \- TensorPass AI Connect React integration.
+
+# \- Customer-connected AI provider workflow.
+
+# \- Knowledge-base search using a read-only tool.
+
+# \- Keyword-based relevance scoring.
+
+# \- Support articles covering accounts, passwords, subscriptions, invoices and troubleshooting.
+
+# \- Human-support guidance.
+
+# \- Basic safeguards against sharing sensitive customer information.
+
+# 
+
+# \## Technology Stack
+
+# 
+
+# \- React 19
+
+# \- TypeScript
+
+# \- Vite 8
+
+# \- TensorPass AI Connect SDK
+
+# \- TensorPass AI Connect React
+
+# \- CSS
+
+# 
+
+# \## Architecture
+
+# 
+
+# 1\. Customer opens the CloudDesk support portal.
+
+# 2\. Customer connects a supported AI provider through TensorPass AI Connect.
+
+# 3\. Customer asks a support question.
+
+# 4\. The AI assistant can invoke the `search\_help\_articles` tool.
+
+# 5\. The tool searches the CloudDesk knowledge base.
+
+# 6\. Relevant articles are returned to the assistant.
+
+# 7\. The assistant generates a customer-facing response.
+
+# 
+
+# \## Knowledge Base
+
+# 
+
+# The initial demonstration includes six sample articles:
+
+# 
+
+# | ID | Topic |
+
+# |---|---|
+
+# | KB001 | Password reset |
+
+# | KB002 | Account details |
+
+# | KB003 | Subscription plans |
+
+# | KB004 | Invoice history |
+
+# | KB005 | Login troubleshooting |
+
+# | KB006 | Human support |
+
+# 
+
+# \## Getting Started
+
+# 
+
+# Requirements: Node.js 20.19+ or 22.12+ and npm.
+
+# 
+
+# Clone the repository:
+
+# 
+
+# ```bash
+
+# git clone https://github.com/54N70SH/clouddesk-ai-support-assistant.git
+
+# cd clouddesk-ai-support-assistant
+
+# ```
+
+# 
+
+# Install dependencies:
+
+# 
+
+# ```bash
+
+# npm install
+
+# ```
+
+# 
+
+# Configure the environment:
+
+# 
+
+# ```bash
+
+# cp .env.example .env
+
+# ```
+
+# 
+
+# Add your TensorPass site key to `.env`:
+
+# 
+
+# ```env
+
+# VITE\_TENSORPASS\_SITE\_KEY=your\_site\_key
+
+# ```
+
+# 
+
+# Start the development server:
+
+# 
+
+# ```bash
+
+# npm run dev
+
+# ```
+
+# 
+
+# Build for production:
+
+# 
+
+# ```bash
+
+# npm run build
+
+# ```
+
+# 
+
+# Run lint checks:
+
+# 
+
+# ```bash
+
+# npm run lint
+
+# ```
+
+# 
+
+# \## Current Scope and Limitations
+
+# 
+
+# This is a portfolio demonstration, not a production-ready customer support platform.
+
+# 
+
+# \- Knowledge retrieval currently uses keyword-based matching, not vector embeddings.
+
+# \- Knowledge-base content is sample data.
+
+# \- Human support escalation provides guidance but does not create a live support ticket.
+
+# \- No customer authentication or persistent conversation storage is implemented.
+
+# \- AI provider availability, usage and billing depend on the connected provider and TensorPass configuration.
+
+# 
+
+# \## Future Enhancements
+
+# 
+
+# \- Automated unit and integration tests.
+
+# \- Improved semantic knowledge retrieval.
+
+# \- Live ticketing integration.
+
+# \- Analytics and support performance dashboards.
+
+# \- Role-based access and audit logging.
+
+# \- Production deployment and monitoring.
+
+# 
+
+# \## Author
+
+# 
+
+# Santosh Venkatesh Yadav
+
+# 
+
+# GitHub: https://github.com/54N70SH
+
+# 
+
+# \---
+
+# 
+
+# Built as a practical demonstration of AI-enabled SaaS product integration using TensorPass AI Connect.
+
